@@ -1,0 +1,29 @@
+^.*\.Rproj$
+^\.Rproj\.user$
+^data-raw$
+dev_history.R
+^dev$
+$run_dev.*
+^.here$
+^LICENSE\.md$
+^README\.Rmd$
+
+# secrets
+^\.Renviron
+
+# dev folders
+_resources/*
+_scratch/*
+
+# VSCode
+^\.vscode/*
+
+# devbox
+^\.devbox/*
+^devbox\.json
+^devbox\.lock
+^flakes/*
+
+# database files
+^.*\.duckdb
+^.*\.duckdb\.wal

@@ -1,0 +1,34 @@
+Package: text2suso
+Title: Leverages LLMs to generate Survey Solutions conditions from text prompts
+Version: 0.0.0.9000
+Authors@R: c(
+        person(
+            given = "Arthur", family = "Shaw",
+            role = c("aut", "cre"), email = "jashaw2002@gmail.com"
+        ),
+        person(
+            "LSMS Team, World Bank Group",
+            role = c("cph", "fnd")
+        )
+    ) 
+Description: Leverage LLMs to draft Survey Solutions conditions that are
+    aware of questionnaire context and informed by Designer best practices.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
+Depends:
+    R (>= 4.1.0)
+Imports: 
+    dplyr,
+    fs,
+    glue,
+    jqr,
+    purrr,
+    ragnar,
+    rmarkdown,
+    susometa (>= 0.3.2),
+    tibble,
+    tidyr
+Remotes: 
+    lsms-worldbank/susometa
