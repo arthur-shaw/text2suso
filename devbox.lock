@@ -1,0 +1,937 @@
+{
+  "lockfile_version": "1",
+  "packages": {
+    "R@latest": {
+      "last_modified": "2025-10-10T13:35:32Z",
+      "resolved": "github:NixOS/nixpkgs/870493f9a8cb0b074ae5b411b2f232015db19a65#R",
+      "source": "devbox-search",
+      "version": "4.5.1",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/84bn8spbjc416n9zg2jwgk6m7l3s73g8-R-4.5.1",
+              "default": true
+            },
+            {
+              "name": "tex",
+              "path": "/nix/store/z5aqvhflbdgxyi6i3w7hj56zwzh2s44d-R-4.5.1-tex"
+            }
+          ],
+          "store_path": "/nix/store/84bn8spbjc416n9zg2jwgk6m7l3s73g8-R-4.5.1"
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/hjb9ky2344l0q6y3rv39a9qqj3jx8rps-R-4.5.1",
+              "default": true
+            },
+            {
+              "name": "tex",
+              "path": "/nix/store/ahr4iy8i5glv0cys4qcgbjrrzz3px451-R-4.5.1-tex"
+            }
+          ],
+          "store_path": "/nix/store/hjb9ky2344l0q6y3rv39a9qqj3jx8rps-R-4.5.1"
+        },
+        "x86_64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/05z4jaks77gd96j9psaadjmmnpbxljfv-R-4.5.1",
+              "default": true
+            },
+            {
+              "name": "tex",
+              "path": "/nix/store/j3crx6xac2pp2pxz2anyzfidprxjd1ha-R-4.5.1-tex"
+            }
+          ],
+          "store_path": "/nix/store/05z4jaks77gd96j9psaadjmmnpbxljfv-R-4.5.1"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/h3pa81i88gz4gx8cf1w65aihhvkq3c3q-R-4.5.1",
+              "default": true
+            },
+            {
+              "name": "tex",
+              "path": "/nix/store/sqjjx0vwiw10bdbhd2r8jf0vl07xraxc-R-4.5.1-tex"
+            }
+          ],
+          "store_path": "/nix/store/h3pa81i88gz4gx8cf1w65aihhvkq3c3q-R-4.5.1"
+        }
+      }
+    },
+    "firefox@latest": {
+      "last_modified": "2025-10-07T08:41:47Z",
+      "resolved": "github:NixOS/nixpkgs/bce5fe2bb998488d8e7e7856315f90496723793c#firefox",
+      "source": "devbox-search",
+      "version": "143.0.4",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/c9whhlx0rkbx787ifk7v3zyn01hlfkmp-firefox-143.0.4",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/c9whhlx0rkbx787ifk7v3zyn01hlfkmp-firefox-143.0.4"
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/rg4xrcnyczwls72821lxc6w8x0cckbqs-firefox-143.0.4",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/rg4xrcnyczwls72821lxc6w8x0cckbqs-firefox-143.0.4"
+        },
+        "x86_64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/57ips912gnvh5p87k36b6f1qmk1smsx9-firefox-143.0.4",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/57ips912gnvh5p87k36b6f1qmk1smsx9-firefox-143.0.4"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/ax4sw4sy6wncdji3n6sfl6vf0hkk6rph-firefox-143.0.4",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/ax4sw4sy6wncdji3n6sfl6vf0hkk6rph-firefox-143.0.4"
+        }
+      }
+    },
+    "github:NixOS/nixpkgs/nixpkgs-unstable": {
+      "last_modified": "2025-10-15T12:59:37Z",
+      "resolved": "github:NixOS/nixpkgs/35f590344ff791e6b1d6d6b8f3523467c9217caf?lastModified=1760533177&narHash=sha256-OwM1sFustLHx%2BxmTymhucZuNhtq98fHIbfO8Swm5L8A%3D"
+    },
+    "rPackages.crayon@latest": {
+      "last_modified": "2025-10-10T13:35:32Z",
+      "resolved": "github:NixOS/nixpkgs/870493f9a8cb0b074ae5b411b2f232015db19a65#rPackages.crayon",
+      "source": "devbox-search",
+      "version": "1.5.3",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/jm9yql36ncv3fqxwc18nbn17rhbbwg5v-r-crayon-1.5.3",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/jm9yql36ncv3fqxwc18nbn17rhbbwg5v-r-crayon-1.5.3"
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/8nkbl2s8jiaabl41yr5vzaydap4mnbnz-r-crayon-1.5.3",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/8nkbl2s8jiaabl41yr5vzaydap4mnbnz-r-crayon-1.5.3"
+        },
+        "x86_64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/mm83i1ih128392k2ssv4ffvrrij9ji5z-r-crayon-1.5.3",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/mm83i1ih128392k2ssv4ffvrrij9ji5z-r-crayon-1.5.3"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/q1xbij96cimnyzxb9b146z5q0w1gq835-r-crayon-1.5.3",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/q1xbij96cimnyzxb9b146z5q0w1gq835-r-crayon-1.5.3"
+        }
+      }
+    },
+    "rPackages.dbplyr@latest": {
+      "last_modified": "2025-10-10T13:35:32Z",
+      "resolved": "github:NixOS/nixpkgs/870493f9a8cb0b074ae5b411b2f232015db19a65#rPackages.dbplyr",
+      "source": "devbox-search",
+      "version": "2.5.0",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/f0z3f4bwbbk2xl3cj2k1b3sgmqwqa93l-r-dbplyr-2.5.0",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/f0z3f4bwbbk2xl3cj2k1b3sgmqwqa93l-r-dbplyr-2.5.0"
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/w1i858gp2wy0l0hygycm5mmyy1z2aa7v-r-dbplyr-2.5.0",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/w1i858gp2wy0l0hygycm5mmyy1z2aa7v-r-dbplyr-2.5.0"
+        },
+        "x86_64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/a69ii7bbirhg2rwclfq96fz93wx8z5a2-r-dbplyr-2.5.0",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/a69ii7bbirhg2rwclfq96fz93wx8z5a2-r-dbplyr-2.5.0"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/n9v88y2lzyxvsyvbm2pqqwdx4b1di70i-r-dbplyr-2.5.0",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/n9v88y2lzyxvsyvbm2pqqwdx4b1di70i-r-dbplyr-2.5.0"
+        }
+      }
+    },
+    "rPackages.devtools@latest": {
+      "last_modified": "2025-10-10T13:35:32Z",
+      "resolved": "github:NixOS/nixpkgs/870493f9a8cb0b074ae5b411b2f232015db19a65#rPackages.devtools",
+      "source": "devbox-search",
+      "version": "2.4.5",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/00yh6vrbmbwx3vr5rfqgxvsgpjrmcbp1-r-devtools-2.4.5",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/00yh6vrbmbwx3vr5rfqgxvsgpjrmcbp1-r-devtools-2.4.5"
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/1q1dhrjc8xs1gwvl4a9z4lqb2r2hnfqc-r-devtools-2.4.5",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/1q1dhrjc8xs1gwvl4a9z4lqb2r2hnfqc-r-devtools-2.4.5"
+        },
+        "x86_64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/s9zyn3wn06b9yzsibrnh8q23ghlzzgd8-r-devtools-2.4.5",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/s9zyn3wn06b9yzsibrnh8q23ghlzzgd8-r-devtools-2.4.5"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/fmbk5yzpknydidwjcj779x21a2nq9mqx-r-devtools-2.4.5",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/fmbk5yzpknydidwjcj779x21a2nq9mqx-r-devtools-2.4.5"
+        }
+      }
+    },
+    "rPackages.dplyr@latest": {
+      "last_modified": "2025-10-10T13:35:32Z",
+      "resolved": "github:NixOS/nixpkgs/870493f9a8cb0b074ae5b411b2f232015db19a65#rPackages.dplyr",
+      "source": "devbox-search",
+      "version": "1.1.4",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/hnhajhflmbfs3k0k1nn1iaszsjrgma3y-r-dplyr-1.1.4",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/hnhajhflmbfs3k0k1nn1iaszsjrgma3y-r-dplyr-1.1.4"
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/32lavzv0px9grpiidl5ygys66ad1ypyk-r-dplyr-1.1.4",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/32lavzv0px9grpiidl5ygys66ad1ypyk-r-dplyr-1.1.4"
+        },
+        "x86_64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/95bp3wlm8drqwg1kdkzr47qys623kzwk-r-dplyr-1.1.4",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/95bp3wlm8drqwg1kdkzr47qys623kzwk-r-dplyr-1.1.4"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/skzkvssff45wa608dwvkngd6489wq97x-r-dplyr-1.1.4",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/skzkvssff45wa608dwvkngd6489wq97x-r-dplyr-1.1.4"
+        }
+      }
+    },
+    "rPackages.fs@latest": {
+      "last_modified": "2025-10-10T13:35:32Z",
+      "resolved": "github:NixOS/nixpkgs/870493f9a8cb0b074ae5b411b2f232015db19a65#rPackages.fs",
+      "source": "devbox-search",
+      "version": "1.6.6",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/r00n6y94l7k8pnq6rzawys0aa3gic7lr-r-fs-1.6.6",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/r00n6y94l7k8pnq6rzawys0aa3gic7lr-r-fs-1.6.6"
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/h87vvrdp1b52rf27y2cbhhmfgj529w4x-r-fs-1.6.6",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/h87vvrdp1b52rf27y2cbhhmfgj529w4x-r-fs-1.6.6"
+        },
+        "x86_64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/aka9qfbzsl2k2wyjbgcr46wqjf7ay9lw-r-fs-1.6.6",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/aka9qfbzsl2k2wyjbgcr46wqjf7ay9lw-r-fs-1.6.6"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/x06nv7gawrjcvjs6345lara778pskik0-r-fs-1.6.6",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/x06nv7gawrjcvjs6345lara778pskik0-r-fs-1.6.6"
+        }
+      }
+    },
+    "rPackages.glue@latest": {
+      "last_modified": "2025-10-10T13:35:32Z",
+      "resolved": "github:NixOS/nixpkgs/870493f9a8cb0b074ae5b411b2f232015db19a65#rPackages.glue",
+      "source": "devbox-search",
+      "version": "1.8.0",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/20gis803c3lg6z62r8gfv25dns0dx58m-r-glue-1.8.0",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/20gis803c3lg6z62r8gfv25dns0dx58m-r-glue-1.8.0"
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/7aavx53v2kim0la72fb3yqslb5x8bjp8-r-glue-1.8.0",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/7aavx53v2kim0la72fb3yqslb5x8bjp8-r-glue-1.8.0"
+        },
+        "x86_64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/1i2yba0dkalcd819qpcm3mjlkxsy4nky-r-glue-1.8.0",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/1i2yba0dkalcd819qpcm3mjlkxsy4nky-r-glue-1.8.0"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/hhm2a4vyjl2j33pc0mh8c3s202zck12l-r-glue-1.8.0",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/hhm2a4vyjl2j33pc0mh8c3s202zck12l-r-glue-1.8.0"
+        }
+      }
+    },
+    "rPackages.here@latest": {
+      "last_modified": "2025-10-10T13:35:32Z",
+      "resolved": "github:NixOS/nixpkgs/870493f9a8cb0b074ae5b411b2f232015db19a65#rPackages.here",
+      "source": "devbox-search",
+      "version": "1.0.1",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/zn5mp6y14ag0xkq1bkli9z41k3zcpvvs-r-here-1.0.1",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/zn5mp6y14ag0xkq1bkli9z41k3zcpvvs-r-here-1.0.1"
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/4ajg49dmay18v0gapfkcz47k96k6awj3-r-here-1.0.1",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/4ajg49dmay18v0gapfkcz47k96k6awj3-r-here-1.0.1"
+        },
+        "x86_64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/4awvvsc7iwckdxqgscapj48ig6yrb895-r-here-1.0.1",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/4awvvsc7iwckdxqgscapj48ig6yrb895-r-here-1.0.1"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/78g2cravv84fhhmhcsax781fk6mdlcr6-r-here-1.0.1",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/78g2cravv84fhhmhcsax781fk6mdlcr6-r-here-1.0.1"
+        }
+      }
+    },
+    "rPackages.jqr@latest": {
+      "last_modified": "2025-10-10T13:35:32Z",
+      "resolved": "github:NixOS/nixpkgs/870493f9a8cb0b074ae5b411b2f232015db19a65#rPackages.jqr",
+      "source": "devbox-search",
+      "version": "1.4.0",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/byqc4njri0yi29vpd8zb42wfv97zrppn-r-jqr-1.4.0",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/byqc4njri0yi29vpd8zb42wfv97zrppn-r-jqr-1.4.0"
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/x8gybs920xnxgz8kg88j9bs6n9mvb36v-r-jqr-1.4.0",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/x8gybs920xnxgz8kg88j9bs6n9mvb36v-r-jqr-1.4.0"
+        },
+        "x86_64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/1igh39fk13534pdc42r2kypf5hq5p77p-r-jqr-1.4.0",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/1igh39fk13534pdc42r2kypf5hq5p77p-r-jqr-1.4.0"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/r02wydqgcg72ij3dlbgq0md9wl9b6sfb-r-jqr-1.4.0",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/r02wydqgcg72ij3dlbgq0md9wl9b6sfb-r-jqr-1.4.0"
+        }
+      }
+    },
+    "rPackages.jsonlite@latest": {
+      "last_modified": "2025-10-10T13:35:32Z",
+      "resolved": "github:NixOS/nixpkgs/870493f9a8cb0b074ae5b411b2f232015db19a65#rPackages.jsonlite",
+      "source": "devbox-search",
+      "version": "2.0.0",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/qbjf39kasvmvssvfl1kpa9rjyjcqvxd8-r-jsonlite-2.0.0",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/qbjf39kasvmvssvfl1kpa9rjyjcqvxd8-r-jsonlite-2.0.0"
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/w6f1hhspsh2ri6hcz0917ri1lmab1sig-r-jsonlite-2.0.0",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/w6f1hhspsh2ri6hcz0917ri1lmab1sig-r-jsonlite-2.0.0"
+        },
+        "x86_64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/zjz7fz8ad7g6i15nm0s8abxbmng7473x-r-jsonlite-2.0.0",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/zjz7fz8ad7g6i15nm0s8abxbmng7473x-r-jsonlite-2.0.0"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/hycdhkakz5g133njgr2kl9bwz3nz7i6a-r-jsonlite-2.0.0",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/hycdhkakz5g133njgr2kl9bwz3nz7i6a-r-jsonlite-2.0.0"
+        }
+      }
+    },
+    "rPackages.languageserver@latest": {
+      "last_modified": "2025-10-10T13:35:32Z",
+      "resolved": "github:NixOS/nixpkgs/870493f9a8cb0b074ae5b411b2f232015db19a65#rPackages.languageserver",
+      "source": "devbox-search",
+      "version": "0.3.16",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/q56rlycawyy0pzxj68yvqlmwhihmp81q-r-languageserver-0.3.16",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/q56rlycawyy0pzxj68yvqlmwhihmp81q-r-languageserver-0.3.16"
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/gs55qr9yh9iji75pm0rhspsrk3g74b4a-r-languageserver-0.3.16",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/gs55qr9yh9iji75pm0rhspsrk3g74b4a-r-languageserver-0.3.16"
+        },
+        "x86_64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/q0pdrax4z64zd7jn7jjw1pw8daa2qgxl-r-languageserver-0.3.16",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/q0pdrax4z64zd7jn7jjw1pw8daa2qgxl-r-languageserver-0.3.16"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/x2jryiap0jwlkvsbfgbzawnmv0rdlsa2-r-languageserver-0.3.16",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/x2jryiap0jwlkvsbfgbzawnmv0rdlsa2-r-languageserver-0.3.16"
+        }
+      }
+    },
+    "rPackages.purrr@latest": {
+      "last_modified": "2025-10-10T13:35:32Z",
+      "resolved": "github:NixOS/nixpkgs/870493f9a8cb0b074ae5b411b2f232015db19a65#rPackages.purrr",
+      "source": "devbox-search",
+      "version": "1.1.0",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/by4ml4vmj4kdrrl3q047c9jxap7v8g2z-r-purrr-1.1.0",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/by4ml4vmj4kdrrl3q047c9jxap7v8g2z-r-purrr-1.1.0"
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/lvzz6nn2499gjm4zmv4ba20slh5kvvhr-r-purrr-1.1.0",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/lvzz6nn2499gjm4zmv4ba20slh5kvvhr-r-purrr-1.1.0"
+        },
+        "x86_64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/6yxi7hqiqkm0rwz2g703pv9s9915slib-r-purrr-1.1.0",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/6yxi7hqiqkm0rwz2g703pv9s9915slib-r-purrr-1.1.0"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/38z3pbj0pcckzds8jkaql2pc4ixnrxnp-r-purrr-1.1.0",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/38z3pbj0pcckzds8jkaql2pc4ixnrxnp-r-purrr-1.1.0"
+        }
+      }
+    },
+    "rPackages.ragnar@latest": {
+      "last_modified": "2025-10-10T13:35:32Z",
+      "resolved": "github:NixOS/nixpkgs/870493f9a8cb0b074ae5b411b2f232015db19a65#rPackages.ragnar",
+      "source": "devbox-search",
+      "version": "0.2.0",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/p10wzfd4jbx262irg4gb2cg3zc4cvyas-r-ragnar-0.2.0",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/p10wzfd4jbx262irg4gb2cg3zc4cvyas-r-ragnar-0.2.0"
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/vnahaznly20z89gy48p715mamb33lxqa-r-ragnar-0.2.0",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/vnahaznly20z89gy48p715mamb33lxqa-r-ragnar-0.2.0"
+        },
+        "x86_64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/yazmwsjdwdbxqf10wi681bz7phdfbj1a-r-ragnar-0.2.0",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/yazmwsjdwdbxqf10wi681bz7phdfbj1a-r-ragnar-0.2.0"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/ww9cy5img6m2qlrxkfihz36p1767qy8m-r-ragnar-0.2.0",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/ww9cy5img6m2qlrxkfihz36p1767qy8m-r-ragnar-0.2.0"
+        }
+      }
+    },
+    "rPackages.rmarkdown@latest": {
+      "last_modified": "2025-10-10T13:35:32Z",
+      "resolved": "github:NixOS/nixpkgs/870493f9a8cb0b074ae5b411b2f232015db19a65#rPackages.rmarkdown",
+      "source": "devbox-search",
+      "version": "2.29",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/pv5q6m6wynly0indi4ggfwmcjccywb6y-r-rmarkdown-2.29",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/pv5q6m6wynly0indi4ggfwmcjccywb6y-r-rmarkdown-2.29"
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/dq0v48zqn6llm9pkxcxn53jrba3cx2w6-r-rmarkdown-2.29",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/dq0v48zqn6llm9pkxcxn53jrba3cx2w6-r-rmarkdown-2.29"
+        },
+        "x86_64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/1k9z0ql3wibybbk9r2h3h28agzg4a123-r-rmarkdown-2.29",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/1k9z0ql3wibybbk9r2h3h28agzg4a123-r-rmarkdown-2.29"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/ykpgdb28qmi16cr1q4wrjcvsy70w60jd-r-rmarkdown-2.29",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/ykpgdb28qmi16cr1q4wrjcvsy70w60jd-r-rmarkdown-2.29"
+        }
+      }
+    },
+    "rPackages.shiny@latest": {
+      "last_modified": "2025-10-10T13:35:32Z",
+      "resolved": "github:NixOS/nixpkgs/870493f9a8cb0b074ae5b411b2f232015db19a65#rPackages.shiny",
+      "source": "devbox-search",
+      "version": "1.11.1",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/bph9xrwfavwgnbnz8iimycy75lrz4ip7-r-shiny-1.11.1",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/bph9xrwfavwgnbnz8iimycy75lrz4ip7-r-shiny-1.11.1"
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/dk5wp1cxj1jaq7hwd9zrvd1xz5nh0lpi-r-shiny-1.11.1",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/dk5wp1cxj1jaq7hwd9zrvd1xz5nh0lpi-r-shiny-1.11.1"
+        },
+        "x86_64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/lwhl9cdpl0xym56v8gg335mxwcn51fhj-r-shiny-1.11.1",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/lwhl9cdpl0xym56v8gg335mxwcn51fhj-r-shiny-1.11.1"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/83qjsh2i2cad9zan1f8yfy2vhw5hbsn2-r-shiny-1.11.1",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/83qjsh2i2cad9zan1f8yfy2vhw5hbsn2-r-shiny-1.11.1"
+        }
+      }
+    },
+    "rPackages.testthat@latest": {
+      "last_modified": "2025-10-10T13:35:32Z",
+      "resolved": "github:NixOS/nixpkgs/870493f9a8cb0b074ae5b411b2f232015db19a65#rPackages.testthat",
+      "source": "devbox-search",
+      "version": "3.2.3",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/9691wpj55h976qxqbg36is688kq0nd8b-r-testthat-3.2.3",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/9691wpj55h976qxqbg36is688kq0nd8b-r-testthat-3.2.3"
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/r9hzfzswhkcg8dczjw1rmm4hf20cpxim-r-testthat-3.2.3",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/r9hzfzswhkcg8dczjw1rmm4hf20cpxim-r-testthat-3.2.3"
+        },
+        "x86_64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/2i91n3glny23hl82awipfpxl4shxvni2-r-testthat-3.2.3",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/2i91n3glny23hl82awipfpxl4shxvni2-r-testthat-3.2.3"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/4nz13lr8pnc48y0ga21pkna83lkkhw2p-r-testthat-3.2.3",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/4nz13lr8pnc48y0ga21pkna83lkkhw2p-r-testthat-3.2.3"
+        }
+      }
+    },
+    "rPackages.tibble@latest": {
+      "last_modified": "2025-10-10T13:35:32Z",
+      "resolved": "github:NixOS/nixpkgs/870493f9a8cb0b074ae5b411b2f232015db19a65#rPackages.tibble",
+      "source": "devbox-search",
+      "version": "3.3.0",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/njccqszwf5phhnxrnji0ykk3dq1lf7k7-r-tibble-3.3.0",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/njccqszwf5phhnxrnji0ykk3dq1lf7k7-r-tibble-3.3.0"
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/1zcrhsic1qssxcz2wp1dbw92cm70cwk9-r-tibble-3.3.0",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/1zcrhsic1qssxcz2wp1dbw92cm70cwk9-r-tibble-3.3.0"
+        },
+        "x86_64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/qr3hqfr33nhd9bz9vy41m4xv0wai0ii0-r-tibble-3.3.0",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/qr3hqfr33nhd9bz9vy41m4xv0wai0ii0-r-tibble-3.3.0"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/5bd8h2iq3rdhqmmgdar4300hj250ipp2-r-tibble-3.3.0",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/5bd8h2iq3rdhqmmgdar4300hj250ipp2-r-tibble-3.3.0"
+        }
+      }
+    },
+    "rPackages.tidyr@latest": {
+      "last_modified": "2025-10-10T13:35:32Z",
+      "resolved": "github:NixOS/nixpkgs/870493f9a8cb0b074ae5b411b2f232015db19a65#rPackages.tidyr",
+      "source": "devbox-search",
+      "version": "1.3.1",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/0xw0nfbyas5hqpmi0ks8vra9lq0mzkjp-r-tidyr-1.3.1",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/0xw0nfbyas5hqpmi0ks8vra9lq0mzkjp-r-tidyr-1.3.1"
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/j2hpddiv8s3s66313j8fvkxis0grvnxg-r-tidyr-1.3.1",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/j2hpddiv8s3s66313j8fvkxis0grvnxg-r-tidyr-1.3.1"
+        },
+        "x86_64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/jryc7ha75gf6704lf5a4qpmnxsnw46qa-r-tidyr-1.3.1",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/jryc7ha75gf6704lf5a4qpmnxsnw46qa-r-tidyr-1.3.1"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/4xn2gb4l1l0n1ib4yp5j6f3a3d86z1ag-r-tidyr-1.3.1",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/4xn2gb4l1l0n1ib4yp5j6f3a3d86z1ag-r-tidyr-1.3.1"
+        }
+      }
+    }
+  }
+}

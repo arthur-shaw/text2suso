@@ -1,0 +1,35 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jetify-com/devbox/0.16.0/.schema/devbox.schema.json",
+  "packages": [
+    "R@latest",
+    "rPackages.languageserver@latest",
+    "rPackages.ragnar@latest",
+    "rPackages.dplyr@latest",
+    "rPackages.purrr@latest",
+    "rPackages.rmarkdown@latest",
+    "rPackages.here@latest",
+    "rPackages.fs@latest",
+    "rPackages.jsonlite@latest",
+    "rPackages.tibble@latest",
+    "rPackages.tidyr@latest",
+    "rPackages.glue@latest",
+    "rPackages.jqr@latest",
+    "rPackages.shiny@latest",
+    "rPackages.dbplyr@latest",
+    "firefox@latest",
+    "rPackages.crayon@latest",
+    "path:flakes/susometa#susometa",
+    "rPackages.devtools@latest",
+    "rPackages.testthat@latest"
+  ],
+  "shell": {
+    "init_hook": [
+      "echo 'Welcome to devbox!' > /dev/null"
+    ],
+    "scripts": {
+      "test": [
+        "echo \"Error: no test specified\" && exit 1"
+      ]
+    }
+  }
+}
